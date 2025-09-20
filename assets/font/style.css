@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Artegra Sans';
+    src: local('Artegra Sans Thin'), local('Artegra-Sans-Thin'),
+        url('ArtegraSans-Thin.woff2') format('woff2'),
+        url('ArtegraSans-Thin.woff') format('woff'),
+        url('ArtegraSans-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+  }
